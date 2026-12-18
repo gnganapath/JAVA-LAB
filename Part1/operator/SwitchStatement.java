@@ -1,6 +1,18 @@
 public class SwitchStatement{
 
     public static void main(String[] args){
+
+        ClassicSwitchExample cse = new ClassicSwitchExample();
+
+        SwitchFalseThorughExample.run();
+        //SwitchYieldExample.run();
+        Java14SwitchExample.run();
+    }
+}
+
+
+class ClassicSwitchExample{
+    ClassicSwitchExample(){
         String  day = "Monday";
 
 
@@ -29,10 +41,6 @@ public class SwitchStatement{
             default:
                 System.out.println("Invalid day");
         }
-
-        SwitchFalseThorughExample.run();
-        //SwitchYieldExample.run();
-        Java14SwitchExample.run();
     }
 }
 
@@ -110,3 +118,4 @@ class Java14SwitchExample {
         System.out.println(result);
     }
 }
+
