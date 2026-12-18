@@ -8,6 +8,9 @@ public class HelloJava21World{
 
 }
 
+// compilte and run the above code using below commands
+// javac HelloJava21World.java
+// java HelloJava21World
 
-o/p:
-Hello Java version - 21
+//o/p:
+//Hello Java version - 21
