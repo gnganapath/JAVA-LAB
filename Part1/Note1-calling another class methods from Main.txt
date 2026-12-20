@@ -1,0 +1,94 @@
+1. Call another class method from Main class (public static void main) in Java by creating an instance of that
+2. class or by calling a static method directly if it belongs to the same class.
+3. call the constructor of another class from Main class (public static void main) in Java by creating an instance of that class.
+4. call the void run method of another class from Main class (public static void main) in Java by creating an instance of that class and calling the method using that instance.
+
+
+Method:1
+---------
+Calculator.java
+---------------
+public class Calculator {
+
+    public void add(int a, int b) {
+        int sum = a + b;
+        System.out.println("Addition: " + sum);
+    }
+}
+Main.java
+----------
+public class Main {
+
+    public static void main(String[] args) {
+
+        // Create object of another class
+        Calculator obj = new Calculator();   //Calling a Non-Static Method (Using Object)
+
+        // Call method from another class
+        obj.add(10, 20);
+    }
+}
+
+Method: 2
+---------
+Calculator.java
+---------------
+public class Calculator {
+
+    public static void add(int a, int b) {
+        System.out.println("Addition: " + (a + b));
+    }
+}
+Main.java
+----------
+public class Main {
+    public static void main(String[] args) {
+        // Call static method from another class
+        Calculator.add(10, 20);   //Calling a Static Method (Without Object)
+    }
+}
+
+Method:3
+---------
+Calculator.java
+---------------
+public class Calculator {
+        Calculator() {
+        int add(int a, int b) {
+        System.out.println("Addition: " + (a + b));
+    }
+}
+
+Main.java
+----------
+public class Main {
+    public static void main(String[] args) {
+        // Create object of another class
+        Calculator obj = new Calculator();   //Calling a Non-Static Method (Using Object)
+        obj.add(10, 20);
+          }
+}
+
+Method:4
+---------
+Calculator.java
+---------------
+public class Calculator {
+    static void run() {
+        System.out.println("Running the calculator...");
+        int a = 10;
+        int b = 20;
+        int sum = a + b;
+        System.out.println("Addition: " + sum);
+    }
+    }
+
+ Main.java
+----------
+public class Main {
+    public static void main(String[] args) {
+        // run the method of another class
+        Calculator.run();   //Calling a Static Method (Without Object)
+        // CONS: part is no argument constructor -use the method of another class
+    }
+}
