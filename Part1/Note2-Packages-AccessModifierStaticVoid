@@ -1,0 +1,183 @@
+
+In Java, packages and classes are used to organize code and make programs easier to maintain and reuse.
+
+Let's understand how to create them step by step with examples.
+
+1. How to create a class in Java
+A class is a blueprint for creating objects. It contains variables (data) and methods (functions).
+
+Step 1: Create a Java file named Student.java.
+
+Step 2: Write the following code:
+
+java
+
+public class Student {
+
+    // Variables
+    int id;
+    String name;
+
+    // Method
+    void display() {
+        System.out.println("Student ID: " + id);
+        System.out.println("Student Name: " + name);
+    }
+}
+Here:
+
+public – access modifier.
+
+class – keyword used to create a class.
+
+Student – class name.
+
+id and name – instance variables.
+
+display() – method.
+
+2. How to create an object of a class
+Create another Java file named Main.java.
+
+
+java
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        // Creating object
+        Student s1 = new Student();
+
+        // Assigning values
+        s1.id = 101;
+        s1.name = "John";
+
+        // Calling method
+        s1.display();
+    }
+}
+Output:
+
+
+text
+Student ID: 101
+Student Name: John
+3. How to create a package in Java
+A package is a collection of related classes and interfaces. It helps organize Java files.
+
+For example, let's create a package called mypack.
+
+Step 1: Create a package declaration at the beginning of your Java file.
+
+File: Student.java
+
+
+java
+
+package mypack;
+
+public class Student {
+
+    public void display() {
+        System.out.println("Hello from Student class!");
+    }
+}
+The statement package mypack; tells Java that this class belongs to the mypack package.
+
+Step 2: Create another class to access the package.
+
+File: Main.java
+
+
+java
+
+import mypack.Student;
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        Student s = new Student();
+
+        s.display();
+    }
+}
+Here:
+
+import is used to access a class from another package.
+
+mypack.Student represents the package name and class name.
+
+new Student() creates an object.
+
+Output:
+
+
+text
+Hello from Student class!
+4. Java project folder structure
+Your project should look like this:
+
+JavaProject
+
+mypack
+
+Student.java
+
+Main.java
+
+5. Difference between class and package
+
+Class:
+-------
+Blueprint for objects
+Contains variables and methods
+Created using class keyword
+Example: Student
+
+Package:
+---------
+Collection of related classes
+Organizes classes
+Created using package keyword
+Example: mypack
+
+6. Types of packages in Java
+Java has two main categories:
+
+1. Built-in packages – Already provided by Java.
+
+java.util
+java.io
+java.lang
+java.sql
+
+2. User-defined packages – Packages created by programmers.
+
+mypack
+student
+employee
+
+7. Practice exercise
+Try creating the following structure yourself:
+
+Create a package named employee.
+
+Inside it, create a class named Employee.
+
+Add two variables: empId and empName.
+
+Create a method named displayEmployee().
+
+Create a Main class outside the package.
+
+Import the Employee class and display employee details.
+
+Remember these three important concepts:
+
+package → Creates/declares a package.
+
+import → Accesses classes from another package.
+
+class → Defines a class.
